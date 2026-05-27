@@ -1,3 +1,3 @@
 # adventofcode
 
-This repo contains my solutions of adventofcode.com.
+This repo contains my solutions of https://adventofcode.com.
